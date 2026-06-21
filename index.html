@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gabriel Payares</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    min-height: 100vh;
+    background: #0a0a0a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    padding: 2rem 1rem;
+  }
+  .container {
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+  .avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #1DB954 0%, #6E3AFF 50%, #E8175D 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 4px;
+    letter-spacing: -1px;
+  }
+  .name { font-size: 20px; font-weight: 600; color: #ffffff; letter-spacing: 0.5px; }
+  .handle { font-size: 13px; color: #888; margin-bottom: 8px; }
+  .link-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 18px;
+    border-radius: 14px;
+    text-decoration: none;
+    transition: transform 0.15s ease, opacity 0.15s ease;
+    cursor: pointer;
+  }
+  .link-btn:hover { transform: scale(1.02); opacity: 0.92; }
+  .link-btn:active { transform: scale(0.98); }
+  .icon-wrap {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .icon-wrap svg { width: 22px; height: 22px; }
+  .btn-text { display: flex; flex-direction: column; gap: 1px; }
+  .btn-label { font-size: 15px; font-weight: 600; color: #fff; }
+  .btn-sub { font-size: 12px; color: rgba(255,255,255,0.55); }
+  .arrow { margin-left: auto; color: rgba(255,255,255,0.35); font-size: 18px; }
+  .btn-letterboxd { background: #1a1a1a; border: 1px solid #2a2a2a; }
+  .letterboxd-icon { background: #00C030; }
+  .btn-storygraph { background: #1a1a1a; border: 1px solid #2a2a2a; }
+  .storygraph-icon { background: #E8175D; }
+  .btn-vsco { background: #1a1a1a; border: 1px solid #2a2a2a; }
+  .vsco-icon { background: #fff; }
+  .btn-pinterest { background: #1a1a1a; border: 1px solid #2a2a2a; }
+  .pinterest-icon { background: #E60023; }
+  .btn-spotify { background: #121212; border: 1px solid #1DB954; }
+  .spotify-icon { background: #1DB954; }
+  .divider { width: 40px; height: 1px; background: #222; margin: 4px 0; }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="avatar">GP</div>
+  <p class="name">Gabriel Payares</p>
+  <p class="handle">@gabriel_payares</p>
+
+  <!-- Letterboxd -->
+  <a class="link-btn btn-letterboxd" href="https://boxd.it/fPwrV" target="_blank">
+    <div class="icon-wrap letterboxd-icon">
+      <svg viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+        <path d="M7 4C5.343 4 4 5.343 4 7v10c0 1.657 1.343 3 3 3h10c1.657 0 3-1.343 3-3V7c0-1.657-1.343-3-3-3H7zm5 3a5 5 0 110 10A5 5 0 0112 7zm-3.5 5a3.5 3.5 0 107 0 3.5 3.5 0 00-7 0z"/>
+      </svg>
+    </div>
+    <div class="btn-text">
+      <span class="btn-label">Letterboxd</span>
+      <span class="btn-sub">Películas que he visto</span>
+    </div>
+    <span class="arrow">›</span>
+  </a>
+
+  <!-- StoryGraph -->
+  <a class="link-btn btn-storygraph" href="https://app.thestorygraph.com/profile/gabrielpaya2005" target="_blank">
+    <div class="icon-wrap storygraph-icon">
+      <svg viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+        <path d="M6 4h12a1 1 0 011 1v14a1 1 0 01-1 1H6a1 1 0 01-1-1V5a1 1 0 011-1zm1 3v2h10V7H7zm0 4v2h10v-2H7zm0 4v2h6v-2H7z"/>
+      </svg>
+    </div>
+    <div class="btn-text">
+      <span class="btn-label">StoryGraph</span>
+      <span class="btn-sub">Libros que he leído</span>
+    </div>
+    <span class="arrow">›</span>
+  </a>
+
+  <!-- VSCO -->
+  <a class="link-btn btn-vsco" href="http://vsco.co/gabriel-payares" target="_blank">
+    <div class="icon-wrap vsco-icon">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="12" cy="12" r="10" stroke="#000" stroke-width="1.8"/>
+        <circle cx="12" cy="12" r="5.5" stroke="#000" stroke-width="1.8"/>
+        <circle cx="12" cy="12" r="1.5" fill="#000"/>
+      </svg>
+    </div>
+    <div class="btn-text">
+      <span class="btn-label">VSCO</span>
+      <span class="btn-sub">Fotografía</span>
+    </div>
+    <span class="arrow">›</span>
+  </a>
+
+  <!-- Pinterest -->
+  <a class="link-btn btn-pinterest" href="https://pin.it/5muasqj0W" target="_blank">
+    <div class="icon-wrap pinterest-icon">
+      <svg viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 2C6.477 2 2 6.477 2 12c0 4.236 2.636 7.855 6.356 9.312-.088-.791-.167-2.005.035-2.868.181-.787 1.196-5.074 1.196-5.074s-.305-.61-.305-1.512c0-1.418.823-2.479 1.846-2.479.87 0 1.292.654 1.292 1.437 0 .875-.558 2.187-.847 3.404-.241 1.017.508 1.845 1.509 1.845 1.811 0 3.206-1.909 3.206-4.665 0-2.44-1.754-4.147-4.259-4.147-2.9 0-4.604 2.175-4.604 4.423 0 .875.337 1.813.757 2.324a.3.3 0 01.07.288c-.077.321-.249 1.017-.283 1.159-.045.186-.15.225-.346.136-1.249-.582-2.03-2.407-2.03-3.874 0-3.154 2.292-6.052 6.608-6.052 3.469 0 6.165 2.473 6.165 5.776 0 3.447-2.173 6.22-5.19 6.22-1.013 0-1.966-.527-2.292-1.148l-.623 2.378c-.226.869-.835 1.958-1.244 2.621.937.29 1.931.446 2.962.446 5.522 0 10-4.477 10-10S17.522 2 12 2z"/>
+      </svg>
+    </div>
+    <div class="btn-text">
+      <span class="btn-label">Pinterest</span>
+      <span class="btn-sub">Mis tableros</span>
+    </div>
+    <span class="arrow">›</span>
+  </a>
+
+  <!-- Spotify -->
+  <a class="link-btn btn-spotify" href="https://open.spotify.com/user/x9t6qblk485pko8xluhoyeyh2?si=fd3cae70b6634439" target="_blank">
+    <div class="icon-wrap spotify-icon">
+      <svg viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm4.586 14.424a.622.622 0 01-.857.207c-2.348-1.435-5.304-1.76-8.785-.964a.622.622 0 01-.277-1.215c3.809-.87 7.076-.496 9.712 1.115a.623.623 0 01.207.857zm1.223-2.722a.78.78 0 01-1.072.257C14.14 12.266 10.9 11.68 7.252 12.7a.78.78 0 01-.43-1.498c4.109-1.118 7.713-.424 10.778 1.427a.779.779 0 01.209 1.073zm.105-2.835C14.692 9.08 10.392 8.947 7.17 9.897a.935.935 0 01-.517-1.797c3.687-1.059 9.016-.854 12.569 1.322a.936.936 0 01-.308 1.245z"/>
+      </svg>
+    </div>
+    <div class="btn-text">
+      <span class="btn-label">Spotify</span>
+      <span class="btn-sub">Mis playlists</span>
+    </div>
+    <span class="arrow">›</span>
+  </a>
+
+  <div class="divider"></div>
+  <p style="font-size:11px; color:#444;">hecho con claude.ai</p>
+
+</div>
+</body>
+</html>
